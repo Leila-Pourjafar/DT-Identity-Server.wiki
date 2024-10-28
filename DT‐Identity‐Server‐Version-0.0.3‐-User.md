@@ -8,7 +8,8 @@
 src\Core\Domain\Features\Identity\Users\
 
 ### کانفیگ : 
-ارتباط یک به یک کلاس User , UserProfile 
+ارتباط یک به یک کلاس
+User , UserProfile 
 مسیر : 
 src\Infrastructure\Persistence\Configurations\Features\Identity\Users\
 

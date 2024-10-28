@@ -8,10 +8,12 @@
 src\Core\Domain\Features\Identity\Users\
 
 ### کانفیگ : 
-ارتباط یک به یک کلاس
-User , UserProfile 
-مسیر : 
-src\Infrastructure\Persistence\Configurations\Features\Identity\Users\
+* User
+* UserProfile 
+
+### مسیر : 
+* src\Infrastructure\Persistence\Configurations\Features\Identity\Users\
+
 
 ### تعریف  ComplexType در SharedKernel : 
 

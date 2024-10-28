@@ -1,9 +1,8 @@
 
 # **تغییرات مربوط به کلاس های ذیل می باشد .**
-
-1.User
-2.UserProfile
-3.UserAddress 
+* User
+* UserProfile
+* UserAddress 
 
 ## مسیر : 
 src\Core\Domain\Features\Identity\Users\
